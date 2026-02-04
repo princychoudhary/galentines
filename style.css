@@ -1,0 +1,116 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+body{
+    background-color: rgba(148, 22, 43, 0.664);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width: 800px;
+    height: 400px;
+    background-color: azure;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-image: url(galentine.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.box h1{
+    color: red;
+    shape-outside: margin-box;
+    text-align: center;
+    background: rgba(255,255,255,0.6);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    font-size: 32px;
+    font-style: italic;
+    padding: 10px 30px;
+    border-radius: 12px;
+}
+.rose{
+    background-image: url(roseHandover.png);
+    width: 120px;
+    height: 120px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.button-bar{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.button-bar button {
+  padding: 12px 28px;
+  font-size: 18px;
+  font-family: inherit;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.85);
+  color: #d6336c;
+
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  transform: translate(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(214, 51, 108,0.4);
+}
+.yes-page {
+    background-color: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.happy{
+    background-image: url(happy.png);
+    width: 220px;
+    height: 220px;
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+ .yes-page {
+  background: #ffe6ef;
+  overflow: hidden;
+}
+
+.box {
+  text-align: center;
+  padding: 40px;
+  border-radius: 20px;
+  background: #fff0f5;
+  box-shadow: 0 10px 25px rgba(255, 0, 100, 0.3);
+  animation: pop 1s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.5); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+h1 {
+  color: #ff4d6d;
+  font-size: 2.5rem;
+}
+
